@@ -9,7 +9,7 @@ TODO:
 
 
 IDEAS:
-- different bike routes, needs
+- different bike routes, grocery store vs traveling bike trail
 - map of the bike stations, ideas for new ones (Amherst College)
 - speeds of bikes and tracking on 15 sec intervals
 - how do we restock the bikes in stations 
