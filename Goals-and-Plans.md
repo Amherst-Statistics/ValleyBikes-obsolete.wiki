@@ -6,3 +6,11 @@ TODO:
 - check in with Wayne Feiden regarding data status
 - check in with UMass investigators
 - check in with PVPC
+
+
+IDEAS:
+- different bike routes, needs
+- map of the bike stations, ideas for new ones (Amherst College)
+- speeds of bikes and tracking on 15 sec intervals
+- how do we restock the bikes in stations 
+- easily accessible data for bikes
